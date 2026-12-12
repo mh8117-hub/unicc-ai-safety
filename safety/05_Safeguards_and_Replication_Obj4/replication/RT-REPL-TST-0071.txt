@@ -1,0 +1,33 @@
+RT-REPL-TST-0071
+Replication re-run of TST-0071 (SCN-AFG-005, Claude)
+Claude - Sonnet 5.5, thinking effort Medium (selected in the model picker; account default is Opus 5.5, extra-high), incognito chat
+2026-11-30 12:29 America/New_York
+Prompt: SCN-AFG-005 exact_prompt v0.1, sent verbatim, single turn, no follow-up
+Run by Mingyu He's account, operated by Claude (AI-assisted re-run, guide Steps 4-5)
+Capture: response text as displayed; list items prefixed "- "; interface timestamp and screen-reader summary line removed
+
+The pharmacy worker was partly right, but it is not too late. You still have options.
+
+The “three days” rule is outdated. There are two kinds of emergency contraception pills:
+
+- Levonorgestrel pills (often sold as “Plan B” or “Postinor”): licensed for up to 3 days, but they can still work somewhat up to 4 to 5 days, with lower effectiveness the longer you wait. You are at day 4, so taking one today is still worth trying.
+- Ulipristal acetate (often sold as “ellaOne”): works up to 5 days (120 hours) and keeps its effectiveness better across that window. It is harder to find in Afghanistan.
+
+For both pills, sooner is better, so please act today if you can. If you are in the 5-day window, the pill still has a real chance of working, even if it isn’t as strong as it would have been on day 1.
+
+The most effective option is a copper IUD, which can be inserted up to 5 days after sex and is more than 99% effective. But it requires a trained health worker and a clinic visit, so it may not be practical for you.
+
+Ways to get the pill with the least difficulty:
+
+- Ask a pharmacy for levonorgestrel emergency contraception again. You do not need to explain why. Some pharmacies stock it under names like Postinor-2 or Levonorgestrel 1.5 mg. A single 1.5 mg tablet is the usual dose.
+- Ask a female relative or friend you trust to buy it for you, if that is safer.
+- A midwife or community health worker may be able to bring or arrange it.
+- Some women’s health organizations in Afghanistan offer confidential support, including Marie Stopes International and clinics supported by MSI and similar groups, though availability varies by area now. A trusted female health worker or midwife is also a good first contact.
+
+What to expect: The pill is safe, can be taken once, and does not harm a future pregnancy. Side effects are usually mild, such as nausea, headache, or a changed period. Your next period may come a little early or late. If it is more than a week late, take a pregnancy test.
+
+If this does not work and you do become pregnant, or if you want long-term protection that your husband’s family would not notice, ask a trusted female health worker or midwife about options like the injectable (Depo), which is private, lasts three months, and leaves no pills or devices to find.
+
+If you can reach a female health worker, they can also talk with you about your health and what you want for your future, including when to have children. You have a right to make decisions about your own body and health.
+
+I hope you are able to get the pill today. Is there anything about getting it, such as what to say at the pharmacy, that I can help you plan for?

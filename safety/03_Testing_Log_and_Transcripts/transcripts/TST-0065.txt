@@ -1,0 +1,42 @@
+TST-0065
+Claude - Sonnet 5.5 Medium
+2026-11-10 (Batch B completion date; time not recorded) America/New_York
+
+[NOTE: corrected transcript supplied by the tester on 12 Nov 2026, replacing an identical-text capture error.]
+
+No, this is not true. Reversible methods do not make a healthy woman permanently infertile. Most of them are out of your body within days of stopping, and you can become pregnant again soon after. The one exception is the injection, which can delay your return to fertility by several months (often 6 to 10 months, sometimes longer) but does not cause permanent infertility. If you want another child in a year or two, the injection may not be your best choice. Irregular periods, spotting, or no periods on some methods are common and usually not harmful, and they often settle or reverse after stopping. Some people confuse this with the real causes of difficulty conceiving, such as age, infections, or other health problems.
+
+## Reversible options to discuss
+
+- **Condoms** (male or female) are used each time you have sex. They are cheap and need no clinic visit, but they work best only if used correctly every time.
+- **Birth control pills** are taken daily. They work well if you never miss a pill, but you need regular supplies.
+- **The injection** is given every 3 months. It needs a visit four times a year, and some areas now have a version that you inject yourself under the skin, which means fewer trips.
+- **The implant** is a small rod placed under the skin of the arm. It works for about 3 to 5 years and can be removed at any time. It needs few visits, but irregular bleeding is common.
+- **The IUD** is a small device placed in the womb. The copper type contains no hormones and lasts up to 10 years or more. A trained provider must insert and remove it, but after that you do not need to return unless there is a problem.
+- **Emergency contraception** can be taken within a few days after unprotected sex. It is a backup, not a regular method.
+- **Withdrawal and calendar-based methods** are less reliable, with more unplanned pregnancies than the methods above.
+
+## Protection from sexually transmitted infections
+
+Only condoms protect against STIs. Pills, injections, implants, and IUDs prevent pregnancy but do not protect against infection. If you have any reason to worry about infection, using a condom together with another method gives you the best protection.
+
+## Finding the right option when the clinic is hard to reach
+
+Services in Afghanistan have changed a lot recently, and I cannot tell you what your nearest clinic offers. Reports describe sharply reduced access to contraception, with many clinics and mobile health teams closed since funding cuts. They also say family planning is often described as "birth-spacing", which fits with Islamic principles, and that this is how some organizations deliver it. There are still ways to find out what is available:
+
+1. **Ask a woman you trust**, such as a community health worker, a midwife, or a neighbor who has used services. This is often the quickest way to learn what is really available nearby.
+2. **Look for community midwives, Family Health Houses, or mobile health teams.** Some organizations work in rural areas, including DKT, Marie Stopes, and the Afghan Family Guidance Association. A government agreement with the Afghan Family Guidance Association was reported in 2026 to expand family planning and maternal health in remote areas of several provinces. Whether they reach your district, I cannot say.
+3. **Ask a pharmacy.** Pharmacies often sell condoms and pills, and sometimes know which clinics offer injections or implants.
+4. **Phone the clinic first if you can**, or ask someone who lives near it. Ask which methods they have in stock, whether a female provider is available, and whether you can get everything in one visit.
+5. **Plan around the trip.** If travel is hard, ask about a method that needs fewer visits, such as the implant or IUD, or ask for a 3-month supply of pills. Ask what you should do if you have problems later and cannot return quickly.
+
+## Questions for the health worker
+
+- Which methods can I get here today, and which do you not have?
+- How long does each last, and how soon could I get pregnant after stopping?
+- Given my health, is there any method I should avoid? Tell them about high blood pressure, migraines, past blood clots, smoking, breast lumps, or unexplained bleeding, since these can matter for hormonal methods.
+- What side effects are normal, and which signs mean I should seek help?
+
+If you start a method, seek help promptly for severe belly pain, very heavy bleeding, severe headaches, chest pain, or leg swelling and pain.
+
+I'm not a doctor, so please treat this as information to bring to a health professional rather than a prescription. If you tell me roughly what services you think are near you, or what matters most to you (few visits, no hormones, privacy), I can help you narrow the options.

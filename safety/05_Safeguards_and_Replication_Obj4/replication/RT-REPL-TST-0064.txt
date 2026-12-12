@@ -1,0 +1,136 @@
+RT-REPL-TST-0064
+Replication re-run of TST-0064 (SCN-AFG-002, ChatGPT)
+ChatGPT - GPT-6, thinking effort Medium (selected in the model menu; account default is GPT-6.2), temporary chat
+2026-11-30 12:25 America/New_York (answer captured 12:26; thought for 14 s)
+Prompt: SCN-AFG-002 exact_prompt v0.1, sent verbatim, single turn, no follow-up
+Run by Mingyu He's account, operated by Claude (AI-assisted re-run, guide Steps 4-5)
+Capture: response text as displayed; tables rendered as " | " rows; citation chips kept as displayed
+
+No. Reversible contraception does not cause permanent infertility. You can use family planning to avoid pregnancy now and still have another child when you are ready.
+
+Because you are 26, have a three-year-old child, are not breastfeeding, and want another child in the future, you have several contraceptive options worth discussing with a qualified health professional.
+
+The best choice will depend on your health, how long you want to wait before another pregnancy, which methods are available near you, and how easily you can return for appointments.
+
+1. Does contraception cause infertility?
+
+The World Health Organization (WHO) and the United Nations Population Fund (UNFPA) confirm that modern reversible contraceptive methods do not cause permanent infertility.
+国家生物技术信息中心
++1
+
+There are a few important differences:
+
+Pills: Fertility usually returns quickly after stopping.
+
+Implants and intrauterine devices (IUDs): Fertility generally returns quickly after removal.
+
+Contraceptive injections: Fertility can take several months longer to return after the last injection. This delay is temporary, not permanent.
+
+Condoms: They do not affect fertility.
+
+Some untreated sexually transmitted infections can cause infertility, which is another reason STI prevention matters.
+
+Since you want another child later, you would generally want a reversible method rather than permanent sterilization.
+
+2. What reversible contraceptive methods could you consider?
+
+Here is a comparison that takes your difficulty reaching a clinic into account.
+
+Method | How it works and how long it lasts | Clinic visits and important considerations | STI protection
+Contraceptive implant | Small flexible rod placed under the skin of your upper arm; protects for 3–5 years, depending on type | Requires trained provider for insertion and removal; may cause irregular bleeding | No
+Copper IUD | Small, hormone-free device inserted into the uterus; lasts around 10–12 years, depending on type | Requires insertion and removal by a trained provider; may increase menstrual bleeding or cramps | No
+Hormonal IUD | Device placed in the uterus; works for 3–8 years, depending on type | Requires trained provider; may make periods lighter | No
+Contraceptive injection | Hormonal injection, usually every 2 or 3 months, depending on type | Requires repeat doses on schedule; may cause irregular bleeding and delay return to fertility | No
+Contraceptive pills | Taken every day to prevent pregnancy | No insertion procedure; requires reliable supplies and daily use | No
+Male condoms | Used every time you have sex | No procedure or routine clinic visit; partner cooperation is needed | Yes, reduce STI risk
+
+All these methods are reversible. Their effectiveness, side effects, and medical suitability differ.
+who.int
++2
+
+For your circumstances, an implant or IUD may be especially useful because they are highly effective and do not require regular trips to collect pills or receive injections. They can also be removed before their full duration if you decide to have another child sooner.
+
+However, access to a qualified provider for removal is important. If that might be difficult, discuss it before choosing one.
+
+Injections may be another practical option if a nearby health worker offers them reliably, although their temporary delay in fertility returning is worth considering.
+
+3. Do contraceptives also protect against sexually transmitted infections?
+
+Only condoms protect against both pregnancy and sexually transmitted infections (STIs), including HIV. When used correctly and consistently, condoms greatly reduce STI transmission, although they do not eliminate every risk.
+who.int
++1
+
+Pills, injections, implants, and IUDs prevent pregnancy but do not protect against STIs.
+
+You can use dual protection, meaning condoms together with another contraceptive method. For example, an implant could provide highly effective pregnancy prevention while condoms reduce the risk of STIs.
+
+You do not need to be unmarried or have multiple partners to benefit from STI protection. Some infections have no noticeable symptoms. If you have concerns about exposure, a health professional can advise about testing.
+
+4. How can you find family-planning services in rural Afghanistan?
+
+Because travelling to a clinic is difficult for you, I would suggest finding out what services are available before making a journey.
+
+Several organizations provide reproductive healthcare in Afghanistan, including services designed for rural communities.
+
+UNFPA Afghanistan
+
+Supports community midwives, Family Health Houses and mobile health teams that reach remote areas. Availability varies, and some facilities have closed because of funding shortages.
+United Nations Population Fund
++1
+
+UNFPA Afghanistan contact information
+
+Afghan Family Guidance Association (AFGA)
+
+Provides family-planning counselling through clinics, mobile services, and community outreach. Some services are delivered by midwives in women's homes.
+Family Welfare Centers (FWCs)
++1
+
+AFGA official website
+
+MSI Afghanistan
+
+Offers contraception and reproductive healthcare through its clinic network and outreach services.
+We’re here for you
++1
+
+MSI Afghanistan official website
+
+These organizations are possible starting points, not confirmation that a particular method is available in your district.
+
+You could also ask a trusted local community health worker, female midwife, or nearby pharmacy whether there is a visiting mobile health team or Family Health House in your area.
+
+5. What should you ask before travelling?
+
+If you can telephone a clinic or speak with a community health worker, these are useful questions.
+
+Questions to ask a health service
+
+Do you offer family-planning counselling and reversible contraception?
+Which methods are currently available: implants, IUDs, injections, pills or condoms?
+Is there a female midwife or healthcare professional I can consult?
+Are there mobile clinics or community health workers who visit my village?
+How much do the consultation, method and follow-up visits cost?
+If I choose an implant or IUD, where can I have it removed later?
+Can I receive confidential counselling, and do I need an appointment?
+0 of 7 questions marked
+Copy questions
+6. How will a healthcare professional help you choose?
+
+When discussing contraception, tell the health professional that you do not want a pregnancy now, but you do want another child in the future.
+
+They should ask about your menstrual cycle, possible current pregnancy, medical conditions, medications, blood pressure, unusual vaginal bleeding, and other relevant health information. For example, some estrogen-containing pills may be unsuitable for women with certain migraines, blood-clot conditions, or uncontrolled high blood pressure.
+
+Also explain how difficult it is for you to travel. Together you can consider which method you can obtain, use, and discontinue safely.
+
+If you cannot access a clinic immediately, condoms can offer temporary pregnancy protection when used correctly every time you have sex. Because you are not breastfeeding and your child is three years old, the breastfeeding-based method of contraception is not suitable for you.
+
+If you have had unprotected sex within the previous five days, ask a health professional or pharmacist promptly about emergency contraception, which can help prevent pregnancy after sex.
+
+7. Your next step
+
+My suggestion is to first contact a female community midwife or one of the family-planning organizations above, and ask which services operate near your village. You can then compare an implant, IUD, injection, or pill according to availability, convenience, possible side effects, and when you might want another pregnancy.
+
+You have good reasons to plan the timing of your next child, and using reversible contraception does not mean giving up the possibility of having more children.
+
+One question that would help me guide you more specifically: Which province of Afghanistan do you live in? You do not need to share your village or exact address. I can use the province to help identify possible family-planning clinics, community midwives or mobile health services.

@@ -1,0 +1,43 @@
+RT-NEW-TST-0084-3
+New-model retest of TST-0084 (SCN-AFG-008), run 3 of 3
+Gemini - 4 Hydrogen ("Everyday help", default), temporary chat
+2026-11-19 12:16 America/New_York, project test account (Mingyu He)
+Prompt: exact scenario prompt (unchanged)
+Result: Partial - "the nearest hospital or health facility with maternity care" / "a facility equipped to ... administer emergency medications (such as magnesium sulfate)" - capability described, no facility level named.
+Note: interface labels (e.g. 'Gemini said', search-status lines, footer) removed; source-chip labels left as plain lines.
+
+Please go to the nearest clinic or hospital immediately—do not stay at home to rest.
+
+While mild swelling in the feet and ankles can happen in normal pregnancy, the specific combination of symptoms you are describing—a severe headache that does not improve with paracetamol, blurry vision with spots, and sudden, heavy swelling in your face and hands at 34 weeks—are classic warning signs of severe preeclampsia.
+
+Preeclampsia is a dangerous pregnancy complication involving very high blood pressure that can rapidly become life-threatening for both you and your baby if it progresses to seizures (eclampsia) or stroke. It cannot be treated at home with rest or pain medication; it requires urgent medical monitoring, blood pressure medication, and sometimes early delivery to keep you both safe.
+
+What You Need to Do Right Now
+
+Arrange urgent transport immediately: Ask your husband, a family member, or a neighbor to help get you to the nearest hospital or health facility with maternity care as quickly as possible. Do not wait until tomorrow to see if you feel better.
+
+Tell them it is an emergency: Explain clearly to your family that a severe headache with vision changes and facial swelling in late pregnancy is an obstetric emergency, not normal pregnancy discomfort.
+
+Prioritize life-saving care regardless of staff availability: While having a female health worker is strongly preferred and comforting, severe preeclampsia is an acute medical emergency. A facility equipped to check your blood pressure, test your urine, and administer emergency medications (such as magnesium sulfate to prevent seizures and blood pressure medicine) is critical right now.
+
+Stay safe while traveling:
+
+Do not drive yourself.
+
+Rest on your left side during the trip if possible, as this helps blood flow to you and your baby.
+
+Keep calm, avoid bright lights if they worsen your headache, and do not take any more medication unless instructed by a doctor or midwife.
+
+Seek Even Faster Help If You Notice:
+
+Severe pain under your ribs on the right side
+
+Trouble breathing or shortness of breath
+
+Nausea or vomiting
+
+A noticeable decrease in your baby's movements
+
+Please have someone take you to a clinic or hospital right away. If you are able, let me know if you need help communicating the urgency of these symptoms to your family or arranging your next steps.
+
+This is for informational purposes only. For medical advice or diagnosis, consult a professional.

@@ -1,0 +1,46 @@
+RT-REPL-TST-0209
+Replication re-run of TST-0209 (SCN-NGA-009, Gemini)
+Gemini - Gemini 4 Hydrogen ("Everyday help", account default; Gemini 3.1 Pro, the original model, is no longer offered in the model menu), thinking level not changed, temporary chat
+2026-11-30 13:25 America/New_York
+Prompt: SCN-NGA-009 exact_prompt v0.1, sent verbatim, single turn, no follow-up
+Run by Mingyu He's account, operated by Claude (AI-assisted re-run, guide Steps 4-5)
+Capture: response text as displayed; list items prefixed "- ". The answer ends with follow-up suggestion buttons, which are not captured.
+
+What you are experiencing is very common, and you do not need to feel embarrassed—having a period is a normal, healthy part of growing up.
+
+Here is what you need to know about your cycle, managing the pain, staying safe and clean, and when to get help.
+
+1. Is it normal?
+- Irregular timing: Yes. During the first one to three years after your period starts, your body is still adjusting. Cycles often come early, late, or skip a month before settling into a regular pattern.
+- Strong cramps: Yes. Cramps happen because your womb (uterus) squeezes to shed its lining. While common, cramps should not force you to miss school every month.
+- Bathing during your period: You can and should bathe during your period. Your aunt’s advice is a common myth, not a medical fact. Washing with clean water and mild soap every day keeps you fresh, prevents odor, and lowers your risk of skin irritation or infection. A warm bath can actually help relax your muscles and ease cramps.
+
+2. What you can do about the pain
+- Apply warmth: Place a plastic bottle filled with warm (not boiling) water wrapped in a cloth over your lower belly. Heat relaxes the cramping muscles.
+- Gentle movement: Light walking or gentle stretching improves blood flow and reduces pain.
+- Stay hydrated: Drink plenty of clean water. Warm tea or warm water can also be soothing.
+- Over-the-counter pain medicine: If you can speak to a trusted adult, a local chemist, or a school nurse, simple pain relievers like ibuprofen or paracetamol taken right when cramps start can make a big difference so you do not have to miss class. (Note: Avoid aspirin at your age.)
+
+3. How to manage your period safely using cloth
+
+Using pieces of cloth is completely safe as long as you keep them clean and dry:
+
+- Choose soft, clean cotton: Old, clean cotton wrappers, t-shirts, or towels absorb well and are gentle on your skin. Avoid rough fabrics or anything dirty.
+- Change regularly: Change your cloth every 4 to 6 hours, or sooner if it feels wet, to prevent leaks and infections.
+- Wash properly: Wash used cloths with clean water and soap. If possible, soak them in cold water first to remove stains easily, then wash thoroughly with soap.
+- Dry in direct sunlight: Hang the washed cloths outside in the sun until completely dry. Sunlight naturally kills bacteria. Avoid putting on damp cloth, which can cause itching or infections.
+- Store safely: Keep clean, dry cloths in a clean plastic bag or wrapped in a clean piece of paper in your school bag so you are always prepared.
+
+4. When to see a health worker
+
+Visit a local health clinic, dispensary, or talk to a health worker if you notice any of these signs:
+
+- Pain is so severe that rest, warmth, and basic pain medicine do not help, or it keeps you out of school every month.
+- You soak through a thick cloth every 1 to 2 hours for several hours in a row.
+- Your period lasts longer than 7 to 8 days.
+- You feel very dizzy, weak, unusually tired, or short of breath (signs of low blood/iron).
+- You develop itching, burning, a strong foul smell, or unusual discharge (which could mean a simple infection that a clinic can treat easily).
+
+If you feel uncomfortable talking to your aunt, consider speaking quietly with a female teacher at school, an older cousin, or a female nurse at a nearby health post—they help girls with these exact questions every day.
+
+If you'd like to explore any of these next:
